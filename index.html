@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocVela — 5 website options</title>
+<meta name="description" content="Five design options for the DocVela website. Each one is a full, working page: open any of them on your phone or computer.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DocVela">
+<meta property="og:title" content="DocVela — 5 website options">
+<meta property="og:description" content="Five design options for the DocVela website. Each one is a full, working page: open any of them on your phone or computer.">
+<meta property="og:url" content="https://mipruthviraj.github.io/DocVela-Website/">
+<meta property="og:image" content="https://mipruthviraj.github.io/DocVela-Website/previews/option-1-relay.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E1A33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FFD54A'/%3E%3Cpath fill='%2315294B' fill-rule='evenodd' d='M9 7h6.2C21 7 24.5 10.6 24.5 16S21 25 15.2 25H9zm4.4 4v10h1.7c3.3 0 5-1.8 5-5s-1.7-5-5-5z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap">
+<style>
+:root{
+  --navy:#0E1A33;--navy-2:#13234A;--navy-3:#1A2D5C;
+  --line:rgba(255,255,255,.1);--text:#F4F6FB;--muted:#AEB8CF;--y:#FFD43B;
+  --sans:'General Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-height:100vh;background:var(--navy);color:var(--text);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 520px at 85% -10%,rgba(255,212,59,.12),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(70,110,220,.14),transparent 60%)}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+header{padding:28px 0 0}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:20px;letter-spacing:-.01em}
+.brand svg{width:32px;height:32px;flex:none}
+.intro{padding:64px 0 48px;max-width:780px}
+.kicker{display:flex;align-items:center;gap:10px;font:500 12.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--y)}
+.kicker::before{content:"";width:22px;height:2px;background:var(--y)}
+h1{margin-top:20px;font-size:clamp(40px,6.4vw,78px);line-height:1;letter-spacing:-.04em;font-weight:600}
+h1 em{font-style:normal;color:var(--y)}
+.intro p{margin-top:22px;max-width:560px;font-size:18px;color:var(--muted)}
+.grid{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px;padding-bottom:72px}
+.grid li{grid-column:span 2;display:flex}
+.grid li:nth-child(n+4){grid-column:span 3}
+.card{position:relative;display:flex;flex-direction:column;width:100%;border-radius:20px;background:var(--navy-2);border:1px solid var(--line);overflow:hidden;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);border-color:rgba(255,212,59,.6);box-shadow:0 28px 60px -28px rgba(0,0,0,.7)}
+.card:focus-visible{outline:3px solid var(--y);outline-offset:4px}
+.shot{aspect-ratio:16/10;background:var(--navy-3);border-bottom:1px solid var(--line);overflow:hidden}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .6s var(--ease)}
+.card:hover .shot img{transform:scale(1.025)}
+.body{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
+.num{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.name{margin-top:10px;font-size:25px;line-height:1.15;font-weight:600;letter-spacing:-.02em}
+.desc{margin-top:8px;font-size:15.5px;color:var(--muted)}
+.go{margin-top:auto;padding-top:18px;display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--y)}
+.go svg{width:18px;height:18px;flex:none;transition:transform .3s var(--ease)}
+.card:hover .go svg{transform:translateX(4px)}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--muted)}
+@media (max-width:980px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .grid li,.grid li:nth-child(n+4){grid-column:auto}
+  .grid li:last-child{grid-column:1 / -1}
+  .grid li:last-child .card{flex-direction:row}
+  .grid li:last-child .shot{width:52%;flex:none;border-bottom:0;border-right:1px solid var(--line)}
+}
+@media (max-width:620px){
+  .wrap{width:min(1200px,100% - 32px)}
+  header{padding-top:20px}
+  .intro{padding:36px 0 32px}
+  .intro p{font-size:17px}
+  .grid{grid-template-columns:minmax(0,1fr);gap:16px;padding-bottom:48px}
+  .grid li:last-child .card{flex-direction:column}
+  .grid li:last-child .shot{width:auto;border-right:0;border-bottom:1px solid var(--line)}
+  .body{padding:18px 18px 20px}
+  .name{font-size:23px}
+}
+@media (prefers-reduced-motion:reduce){
+  .card,.shot img,.go svg{transition:none}
+  .card:hover{transform:none}.card:hover .shot img{transform:none}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <span class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#FFD43B"/><path fill="#0E1A33" fill-rule="evenodd" d="M9 7h6.2C21 7 24.5 10.6 24.5 16S21 25 15.2 25H9zm4.4 4v10h1.7c3.3 0 5-1.8 5-5s-1.7-5-5-5z"/></svg>DocVela</span>
+</header>
+
+<main class="wrap">
+  <section class="intro" aria-labelledby="title">
+    <p class="kicker">Website options</p>
+    <h1 id="title">Five looks for <em>DocVela</em>.</h1>
+    <p>Each option is a full, working page with the same content in a different style. Open any of them on your phone or your computer.</p>
+  </section>
+
+  <ul class="grid" aria-label="The five options">
+    <li><a class="card" href="option-1-relay/">
+      <div class="shot"><img src="previews/option-1-relay-720.jpg" srcset="previews/option-1-relay-720.jpg 720w, previews/option-1-relay.jpg 1200w" sizes="(max-width:620px) 100vw, (max-width:980px) 50vw, 400px" width="1200" height="750" alt=""></div>
+      <div class="body"><span class="num">Option 1</span><span class="name">Relay</span><span class="desc">A clean software-product look. A job card plays the five steps, from Assign to Bill once, by itself.</span><span class="go">Open option 1<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></div>
+    </a></li>
+    <li><a class="card" href="option-2-ledger/">
+      <div class="shot"><img src="previews/option-2-ledger-720.jpg" srcset="previews/option-2-ledger-720.jpg 720w, previews/option-2-ledger.jpg 1200w" sizes="(max-width:620px) 100vw, (max-width:980px) 50vw, 400px" width="1200" height="750" alt=""></div>
+      <div class="body"><span class="num">Option 2</span><span class="name">Ledger</span><span class="desc">Reads like a financial newspaper: a masthead, serif headlines and a register of every job.</span><span class="go">Open option 2<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></div>
+    </a></li>
+    <li><a class="card" href="option-3-control-room/">
+      <div class="shot"><img src="previews/option-3-control-room-720.jpg" srcset="previews/option-3-control-room-720.jpg 720w, previews/option-3-control-room.jpg 1200w" sizes="(max-width:620px) 100vw, (max-width:980px) 50vw, 400px" width="1200" height="750" alt="" loading="lazy"></div>
+      <div class="body"><span class="num">Option 3</span><span class="name">Control Room</span><span class="desc">A dark operations screen with a live board of every job in every department.</span><span class="go">Open option 3<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></div>
+    </a></li>
+    <li><a class="card" href="option-4-wayfinding/">
+      <div class="shot"><img src="previews/option-4-wayfinding-720.jpg" srcset="previews/option-4-wayfinding-720.jpg 720w, previews/option-4-wayfinding.jpg 1200w" sizes="(max-width:620px) 100vw, (max-width:980px) 50vw, 600px" width="1200" height="750" alt="" loading="lazy"></div>
+      <div class="body"><span class="num">Option 4</span><span class="name">Wayfinding</span><span class="desc">Airport-signage style: big yellow signs, a flip-board of jobs and a route map from team to team.</span><span class="go">Open option 4<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></div>
+    </a></li>
+    <li><a class="card" href="option-5-routing-slip/">
+      <div class="shot"><img src="previews/option-5-routing-slip-720.jpg" srcset="previews/option-5-routing-slip-720.jpg 720w, previews/option-5-routing-slip.jpg 1200w" sizes="(max-width:620px) 100vw, (max-width:980px) 52vw, 600px" width="1200" height="750" alt="" loading="lazy"></div>
+      <div class="body"><span class="num">Option 5</span><span class="name">Routing Slip</span><span class="desc">An Indian office desk: rubber stamps on each step, carbon copies for each seat and a clipboard of documents.</span><span class="go">Open option 5<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></div>
+    </a></li>
+  </ul>
+</main>
+
+<footer class="wrap">
+  <p>Draft designs for review. Contact details, client names and numbers in the pages are placeholders.</p>
+</footer>
+</body>
+</html>
